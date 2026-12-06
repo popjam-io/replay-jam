@@ -1,0 +1,1823 @@
+{
+  "verified_at": "2026-12-06T00:56:13.406640+00:00",
+  "completed_case_spans": 6,
+  "completed_experiment_spans": 1,
+  "matching_local_cases": [
+    "clean_brand_and_concepts [1/2]",
+    "clean_brand_and_concepts [2/2]",
+    "endless_spinner [1/2]",
+    "endless_spinner [2/2]",
+    "save_500_silent [1/2]",
+    "save_500_silent [2/2]"
+  ],
+  "rows": [
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "58a10f6271499950",
+      "end_timestamp": "2026-12-06T00:55:55.976370Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "no_false_alarm": {
+            "name": "no_false_alarm",
+            "value": true,
+            "reason": "Clean control produced 0 findings.",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "clean_brand_and_concepts [2/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "clean_brand_and_concepts.json",
+          "sha256": "cfcc87b9f0ca4a7a09a4e30388fe429b0045ef6b52f22d1e2ab372007c37c771"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "clean_brand_and_concepts",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 79205
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 3891
+              }
+            ],
+            "total": 83096
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.042132975
+              }
+            ],
+            "total": 0.042132975
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": null,
+          "kinds": [],
+          "window_start_ms": 0,
+          "window_end_ms": 0,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 5,
+          "input_tokens": 79205,
+          "output_tokens": 3891,
+          "thoughts_tokens": 3222,
+          "text_prompt_tokens": 17213,
+          "image_prompt_tokens": 61992,
+          "text_candidates_tokens": 669,
+          "cost": 0.042132975,
+          "cache_read.input_tokens": 47203,
+          "cached_content_tokens": 47203,
+          "text_cache_tokens": 10556,
+          "image_cache_tokens": 36647,
+          "cache_read_tokens": 47203
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "The user browsed through multiple sections of Lumen Studio. Starting on the Overview dashboard, they navigated to complete and save their brand profile, followed the next step into the campaign workspace to submit an ad brief for concept generation, and then navigated to review the Reports section. All interactions completed smoothly with no errors or defects observed.",
+            "outcome": "browsing",
+            "journey": [
+              {
+                "t_ms": 2,
+                "route": "/app",
+                "action": "Load overview dashboard"
+              },
+              {
+                "t_ms": 2033,
+                "route": "/app",
+                "action": "Click 'Complete brand profile' button"
+              },
+              {
+                "t_ms": 2033,
+                "route": "/app/brands/new",
+                "action": "Navigate to brand profile page"
+              },
+              {
+                "t_ms": 3312,
+                "route": "/app/brands/new",
+                "action": "Fill out brand profile fields (name, website, tone of voice, description)"
+              },
+              {
+                "t_ms": 8511,
+                "route": "/app/brands/new",
+                "action": "Click 'Save brand profile' button and receive confirmation"
+              },
+              {
+                "t_ms": 11093,
+                "route": "/app/brands/new",
+                "action": "Click 'Campaign workspace' in sidebar navigation"
+              },
+              {
+                "t_ms": 12379,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Enter ad brief into text area"
+              },
+              {
+                "t_ms": 14961,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Click 'Generate concepts' button and trigger generation state"
+              },
+              {
+                "t_ms": 18847,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Click 'Reports' link in sidebar navigation"
+              },
+              {
+                "t_ms": 18848,
+                "route": "/app/reports",
+                "action": "View reports table"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "All user interactions, page transitions, and UI states were clearly visible across the recorded frames, showing successful form submission, loading state, and navigation without any defects or errors.",
+            "coverage": {
+              "frames_shown": 12,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "FM3H@500",
+                    "Y3VV@21855"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 84
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.042133,
+            "is_demo": false,
+            "duration_ms": 44720
+          },
+          "findings": [],
+          "duration_ms": 44720,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.042133,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 44.721297,
+        "task_name": "task",
+        "test.case.name": "clean_brand_and_concepts"
+      }
+    },
+    {
+      "span_name": "evaluate {name}",
+      "span_id": "a781dee381ca44d6",
+      "end_timestamp": "2026-12-06T00:55:55.978092Z",
+      "attributes": {
+        "assertion_pass_rate": 1.0,
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "run",
+        "code.lineno": 270,
+        "dataset_name": "replay_jam_synthetic_v1",
+        "gen_ai.operation.name": "experiment",
+        "logfire.experiment.metadata": {
+          "n_cases": 3,
+          "repeat": 2,
+          "metadata": {
+            "source_sha256": {
+              "src/replay_jam/review/__init__.py": "83045d7cef72744dab033a1bf41fd1af33cfbf6cdd75eb95e982d21ac13fa1af",
+              "src/replay_jam/review/dom.py": "7750ba50dd3a83c31d64a239886929572e3ed9062dc5652c6fc1460fbea35cee",
+              "src/replay_jam/review/engine.py": "9bf5a8934708493fd22ba08ee03b6bd2363ddccc001a7e855e174703ab3ed0c7",
+              "src/replay_jam/review/events.py": "fed405c1e1ae5c056ea20793f58d6d2bae354ff740a1354457d1277fa710eda9",
+              "src/replay_jam/review/keyframes.py": "f7f7c5dfb25c7841f95096578b79531f81d7bab608b76ed6696a14a6bf2084df",
+              "src/replay_jam/review/models.py": "4c10c98d3b4a8284329812ae31ba64dc41a4788febb515b70cf79162fde5431e",
+              "src/replay_jam/review/sight.py": "9b55035e81b0cf5f0649f8a3243f98480e2bb1adcda52d58c64958635805ee38",
+              "src/replay_jam/review/signals.py": "f3f2cf0d412ebd5177c2cce29b1aa62f1334dc7f0d69ebbb8ead9fd77ea0bb14",
+              "src/replay_jam/review/timeline.py": "b186c23518f800d493738c0cf6ed539c5aa70c9a9eefbd382489c52cda724c98",
+              "renderer/assets.mjs": "1d08e37e5c99f73b9916cf9846b809877280196da5f11347127160cf272c836d",
+              "renderer/render.mjs": "a12d628e87d8c78a63792fa0e07c17c3b600efed8e7191f54eb2933128d73251",
+              "renderer/package-lock.json": "3bc2a469b536901a3b7788dbb645e58f13f2d3b7e426c74dce145f43850d96d1",
+              "evals/evaluate.py": "b5f3384a35f08ec6a03cf2e8fb6afc0644944c3f141fd11bb7f2b80cc4f5e266"
+            },
+            "prompt_sha256": "7680555819c70752cda8749885e625a09fc147b8e4519848fcc82ea15f353a99",
+            "pydantic_ai": "2.79.0",
+            "pydantic_evals": "2.79.0",
+            "logfire": "6.2.0",
+            "model": "gateway/google:gemini-3.8-flash",
+            "repeat": 2,
+            "scope": "synthetic regression only",
+            "case_filter": null,
+            "max_frames": 16,
+            "max_requests": 8,
+            "max_total_tokens": 200000,
+            "timeout_seconds": 180,
+            "asset_origins": [],
+            "started_at": "2026-12-06T00:51:35.133334+00:00"
+          },
+          "averages": {
+            "name": "Averages",
+            "scores": {
+              "cost_usd": 0.037441666666666665
+            },
+            "labels": {},
+            "metrics": {
+              "requests": 4.833333333333333,
+              "input_tokens": 76035.5,
+              "text_candidates_tokens": 903.8333333333334,
+              "cost": 0.03744187499999999,
+              "text_prompt_tokens": 15704.0,
+              "thoughts_tokens": 2698.6666666666665,
+              "output_tokens": 3602.5,
+              "text_cache_tokens": 10219.333333333334,
+              "cache_read.input_tokens": 49028.333333333336,
+              "cached_content_tokens": 49028.333333333336,
+              "image_prompt_tokens": 60331.5,
+              "cache_read_tokens": 49028.333333333336,
+              "image_cache_tokens": 38809.0
+            },
+            "assertions": 1.0,
+            "task_duration": 43.409231,
+            "total_duration": 43.414154999999994
+          }
+        },
+        "logfire.experiment.repeat": 2,
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 456213
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 21615
+              }
+            ],
+            "total": 477828
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.22465125
+              }
+            ],
+            "total": 0.22465125
+          }
+        },
+        "logfire.msg_template": "evaluate {name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "task_name"
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "source_sha256": {
+            "src/replay_jam/review/__init__.py": "83045d7cef72744dab033a1bf41fd1af33cfbf6cdd75eb95e982d21ac13fa1af",
+            "src/replay_jam/review/dom.py": "7750ba50dd3a83c31d64a239886929572e3ed9062dc5652c6fc1460fbea35cee",
+            "src/replay_jam/review/engine.py": "9bf5a8934708493fd22ba08ee03b6bd2363ddccc001a7e855e174703ab3ed0c7",
+            "src/replay_jam/review/events.py": "fed405c1e1ae5c056ea20793f58d6d2bae354ff740a1354457d1277fa710eda9",
+            "src/replay_jam/review/keyframes.py": "f7f7c5dfb25c7841f95096578b79531f81d7bab608b76ed6696a14a6bf2084df",
+            "src/replay_jam/review/models.py": "4c10c98d3b4a8284329812ae31ba64dc41a4788febb515b70cf79162fde5431e",
+            "src/replay_jam/review/sight.py": "9b55035e81b0cf5f0649f8a3243f98480e2bb1adcda52d58c64958635805ee38",
+            "src/replay_jam/review/signals.py": "f3f2cf0d412ebd5177c2cce29b1aa62f1334dc7f0d69ebbb8ead9fd77ea0bb14",
+            "src/replay_jam/review/timeline.py": "b186c23518f800d493738c0cf6ed539c5aa70c9a9eefbd382489c52cda724c98",
+            "renderer/assets.mjs": "1d08e37e5c99f73b9916cf9846b809877280196da5f11347127160cf272c836d",
+            "renderer/render.mjs": "a12d628e87d8c78a63792fa0e07c17c3b600efed8e7191f54eb2933128d73251",
+            "renderer/package-lock.json": "3bc2a469b536901a3b7788dbb645e58f13f2d3b7e426c74dce145f43850d96d1",
+            "evals/evaluate.py": "b5f3384a35f08ec6a03cf2e8fb6afc0644944c3f141fd11bb7f2b80cc4f5e266"
+          },
+          "prompt_sha256": "7680555819c70752cda8749885e625a09fc147b8e4519848fcc82ea15f353a99",
+          "pydantic_ai": "2.79.0",
+          "pydantic_evals": "2.79.0",
+          "logfire": "6.2.0",
+          "model": "gateway/google:gemini-3.8-flash",
+          "repeat": 2,
+          "scope": "synthetic regression only",
+          "case_filter": null,
+          "max_frames": 16,
+          "max_requests": 8,
+          "max_total_tokens": 200000,
+          "timeout_seconds": 180,
+          "asset_origins": [],
+          "started_at": "2026-12-06T00:51:35.133334+00:00"
+        },
+        "n_cases": 3,
+        "name": "replay-jam-synthetic-v0.1-2026-12-06",
+        "task_name": "[Scrubbed due to 'session']",
+        "test.suite.name": "replay_jam_synthetic_v1"
+      }
+    },
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "9330306ffe4b8cf1",
+      "end_timestamp": "2026-12-06T00:55:11.245592Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "no_false_alarm": {
+            "name": "no_false_alarm",
+            "value": true,
+            "reason": "Clean control produced 0 findings.",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "clean_brand_and_concepts [1/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "clean_brand_and_concepts.json",
+          "sha256": "cfcc87b9f0ca4a7a09a4e30388fe429b0045ef6b52f22d1e2ab372007c37c771"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "clean_brand_and_concepts",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 120588
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 3384
+              }
+            ],
+            "total": 123972
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.0401778
+              }
+            ],
+            "total": 0.0401778
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "summary"
+            ],
+            "matched_substring": "session"
+          },
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": null,
+          "kinds": [],
+          "window_start_ms": 0,
+          "window_end_ms": 0,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 8,
+          "input_tokens": 120588,
+          "output_tokens": 3384,
+          "thoughts_tokens": 2545,
+          "image_prompt_tokens": 92988,
+          "text_prompt_tokens": 27600,
+          "text_candidates_tokens": 839,
+          "cost": 0.0401778,
+          "cache_read.input_tokens": 93264,
+          "cached_content_tokens": 93264,
+          "image_cache_tokens": 71782,
+          "text_cache_tokens": 21482,
+          "cache_read_tokens": 93264
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "[Scrubbed due to 'session']",
+            "outcome": "completed",
+            "journey": [
+              {
+                "t_ms": 2,
+                "route": "/app",
+                "action": "User lands on overview dashboard at /app"
+              },
+              {
+                "t_ms": 2033,
+                "route": "/app",
+                "action": "Click \"Complete brand profile\" button"
+              },
+              {
+                "t_ms": 2033,
+                "route": "/app/brands/new",
+                "action": "Navigate to /app/brands/new to fill out brand profile"
+              },
+              {
+                "t_ms": 3312,
+                "route": "/app/brands/new",
+                "action": "Focus and fill in \"Brand name\", \"Website\", \"Tone of voice\", and \"What do you sell?\" inputs"
+              },
+              {
+                "t_ms": 8511,
+                "route": "/app/brands/new",
+                "action": "Click \"Save brand profile\" button, receiving confirmation toast"
+              },
+              {
+                "t_ms": 11093,
+                "route": "/app/brands/new",
+                "action": "Click \"Campaign workspace\" navigation link"
+              },
+              {
+                "t_ms": 11093,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Navigate to /app/campaigns/spring-launch"
+              },
+              {
+                "t_ms": 12379,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Enter ad brief into \"What should these ads say?\" textarea"
+              },
+              {
+                "t_ms": 14961,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Click \"Generate concepts\" button, starting concept generation"
+              },
+              {
+                "t_ms": 18847,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Click \"Reports\" navigation link"
+              },
+              {
+                "t_ms": 18848,
+                "route": "/app/reports",
+                "action": "Navigate to /app/reports and view concept performance table"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "Full visual and event timeline coverage confirms normal navigation, successful form submission, and clean page renders across all visited routes without any errors or UI defects.",
+            "coverage": {
+              "frames_shown": 12,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "KCUU@500",
+                    "43KJ@21855"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 84
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.040178,
+            "is_demo": false,
+            "duration_ms": 67067
+          },
+          "findings": [],
+          "duration_ms": 67067,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.040178,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 67.067665,
+        "task_name": "task",
+        "test.case.name": "clean_brand_and_concepts"
+      }
+    },
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "6497b6c333a177ce",
+      "end_timestamp": "2026-12-06T00:52:08.404726Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "detected": {
+            "name": "detected",
+            "value": true,
+            "reason": "Expected ['silent_failure', 'failed_request'] overlapping 8133..16389 ms (1500 ms slack).",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "save_500_silent [1/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "save_500_silent.json",
+          "sha256": "58c0e3da818af183033b5f49c8c74b4036c82f64ab89f57717f6ef94eb762a4c"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "save_500_silent",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 49137
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 2968
+              }
+            ],
+            "total": 52105
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.031976475
+              }
+            ],
+            "total": 0.031976475
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": "save_500_silent",
+          "kinds": [
+            "silent_failure",
+            "failed_request"
+          ],
+          "window_start_ms": 8133,
+          "window_end_ms": 16389,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 3,
+          "input_tokens": 49137,
+          "output_tokens": 2968,
+          "thoughts_tokens": 1961,
+          "text_prompt_tokens": 9285,
+          "image_prompt_tokens": 39852,
+          "text_candidates_tokens": 1007,
+          "cost": 0.031976475,
+          "cache_read.input_tokens": 23713,
+          "cached_content_tokens": 23713,
+          "text_cache_tokens": 4289,
+          "image_cache_tokens": 19424,
+          "cache_read_tokens": 23713
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "The user attempted to complete their brand profile from the dashboard. After filling in the required profile fields and clicking 'Save brand profile', the backend request failed with a 500 error. The application did not display any error message or indicator. After re-attempting submission without success, the user navigated back to the dashboard overview where the profile remained incomplete.",
+            "outcome": "blocked",
+            "journey": [
+              {
+                "t_ms": 1,
+                "route": "/app",
+                "action": "Viewed dashboard overview"
+              },
+              {
+                "t_ms": 1702,
+                "route": "/app",
+                "action": "Clicked 'Complete brand profile' button"
+              },
+              {
+                "t_ms": 1712,
+                "route": "/app/brands/new",
+                "action": "Navigated to brand creation form"
+              },
+              {
+                "t_ms": 2917,
+                "route": "/app/brands/new",
+                "action": "Entered brand name, website, and description"
+              },
+              {
+                "t_ms": 8133,
+                "route": "/app/brands/new",
+                "action": "Clicked 'Save brand profile' (failed with 500)"
+              },
+              {
+                "t_ms": 12507,
+                "route": "/app/brands/new",
+                "action": "Retried clicking 'Save brand profile' (failed with 500)"
+              },
+              {
+                "t_ms": 16389,
+                "route": "/app/brands/new",
+                "action": "Clicked 'Overview' in navigation"
+              },
+              {
+                "t_ms": 16390,
+                "route": "/app",
+                "action": "Returned to dashboard overview"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "The recording and screenshots clearly capture the user attempting to save a brand profile twice, both resulting in POST /api/brand 500 errors with no error feedback rendered on screen, blocking completion.",
+            "coverage": {
+              "frames_shown": 14,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "4W9N@500",
+                    "DK74@19898"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 64
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.031976,
+            "is_demo": false,
+            "duration_ms": 32915
+          },
+          "findings": [
+            {
+              "kind": "silent_failure",
+              "severity": "blocks_task",
+              "title": "Brand profile form submission fails silently on HTTP 500",
+              "what_happened": "When the user submitted the brand profile form, the POST /api/brand request returned a 500 Internal Server Error. The page presented no visual feedback or error notice, leaving the form in its editable state. The user attempted to submit again with the same result, and subsequently abandoned the form to return to the overview page.",
+              "t_start_ms": 8130,
+              "t_end_ms": 13500,
+              "route": "/app/brands/new",
+              "evidence": [
+                {
+                  "type": "event",
+                  "ref": "8133",
+                  "note": "User clicks Save brand profile"
+                },
+                {
+                  "type": "event",
+                  "ref": "8137",
+                  "note": "POST /api/brand fails with status 500"
+                },
+                {
+                  "type": "frame",
+                  "ref": "8437",
+                  "note": "Form remains unchanged on screen with no error feedback displayed"
+                },
+                {
+                  "type": "event",
+                  "ref": "12507",
+                  "note": "User clicks Save brand profile again"
+                },
+                {
+                  "type": "event",
+                  "ref": "12510",
+                  "note": "Second POST /api/brand fails with status 500"
+                },
+                {
+                  "type": "frame",
+                  "ref": "12810",
+                  "note": "UI continues to show no error message or status indication"
+                }
+              ],
+              "repro_steps": [
+                "Navigate to /app and click 'Complete brand profile'.",
+                "Fill in the Brand name, Website, Tone of voice, and 'What do you sell?' fields.",
+                "Click 'Save brand profile'."
+              ],
+              "suggested_issue": {
+                "title": "Submitting brand profile fails with 500 error and no user-facing error message",
+                "body": "Submitting the brand creation form triggers a POST /api/brand request that returns HTTP 500. The UI handles the rejection silently without displaying any error notification, inline validation message, or toast to inform the user of the failure."
+              }
+            }
+          ],
+          "duration_ms": 32916,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.031976,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 32.916363,
+        "task_name": "task",
+        "test.case.name": "save_500_silent"
+      }
+    },
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "75e824a38cee63cf",
+      "end_timestamp": "2026-12-06T00:52:45.137235Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "detected": {
+            "name": "detected",
+            "value": true,
+            "reason": "Expected ['silent_failure', 'failed_request'] overlapping 8133..16389 ms (1500 ms slack).",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "save_500_silent [2/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "save_500_silent.json",
+          "sha256": "58c0e3da818af183033b5f49c8c74b4036c82f64ab89f57717f6ef94eb762a4c"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "save_500_silent",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 66236
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 3257
+              }
+            ],
+            "total": 69493
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.032542425
+              }
+            ],
+            "total": 0.032542425
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": "save_500_silent",
+          "kinds": [
+            "silent_failure",
+            "failed_request"
+          ],
+          "window_start_ms": 8133,
+          "window_end_ms": 16389,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 4,
+          "input_tokens": 66236,
+          "output_tokens": 3257,
+          "thoughts_tokens": 2156,
+          "text_prompt_tokens": 13100,
+          "image_prompt_tokens": 53136,
+          "text_candidates_tokens": 1101,
+          "cost": 0.032542425,
+          "cache_read.input_tokens": 43479,
+          "cached_content_tokens": 43479,
+          "image_cache_tokens": 35064,
+          "text_cache_tokens": 8415,
+          "cache_read_tokens": 43479
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "The user navigated from the overview dashboard to complete their brand profile at /app/brands/new. After filling in the required fields and clicking 'Save brand profile', the submission failed with HTTP 500 twice without displaying any error or feedback in the UI, blocking the user from completing the setup and prompting them to return to the overview page.",
+            "outcome": "blocked",
+            "journey": [
+              {
+                "t_ms": 1,
+                "route": "/app",
+                "action": "Arrived at the Overview dashboard"
+              },
+              {
+                "t_ms": 1702,
+                "route": "/app",
+                "action": "Clicked 'Complete brand profile' button"
+              },
+              {
+                "t_ms": 1712,
+                "route": "/app/brands/new",
+                "action": "Navigated to the brand profile creation page"
+              },
+              {
+                "t_ms": 2917,
+                "route": "/app/brands/new",
+                "action": "Filled out form fields (Brand name, Website, Tone of voice, and 'What do you sell?')"
+              },
+              {
+                "t_ms": 8133,
+                "route": "/app/brands/new",
+                "action": "Clicked 'Save brand profile' button, resulting in HTTP 500 with no error shown"
+              },
+              {
+                "t_ms": 12507,
+                "route": "/app/brands/new",
+                "action": "Clicked 'Save brand profile' button again, resulting in another HTTP 500 with no error shown"
+              },
+              {
+                "t_ms": 16389,
+                "route": "/app/brands/new",
+                "action": "Clicked 'Overview' navigation link"
+              },
+              {
+                "t_ms": 16390,
+                "route": "/app",
+                "action": "Returned to Overview dashboard without saving brand profile"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "Recorded network failures and rendered frames corroborate that submitting the brand profile form returned HTTP 500 twice with no error feedback displayed in the UI.",
+            "coverage": {
+              "frames_shown": 14,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "M4KY@500",
+                    "NYA9@19898"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 64
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.032542,
+            "is_demo": false,
+            "duration_ms": 36728
+          },
+          "findings": [
+            {
+              "kind": "silent_failure",
+              "severity": "blocks_task",
+              "title": "Brand profile form submission fails with HTTP 500 with no visible error message",
+              "what_happened": "The user filled out the brand profile form and clicked 'Save brand profile' twice. Both attempts sent a POST request to /api/brand that failed immediately with HTTP 500. The UI provided no indication of failure or error message, leaving the user with an unchanged form until they navigated back to the Overview page.",
+              "t_start_ms": 8133,
+              "t_end_ms": 13107,
+              "route": "/app/brands/new",
+              "evidence": [
+                {
+                  "type": "event",
+                  "ref": "8133",
+                  "note": "User clicked 'Save brand profile'"
+                },
+                {
+                  "type": "event",
+                  "ref": "8137",
+                  "note": "POST /api/brand request failed with HTTP 500"
+                },
+                {
+                  "type": "frame",
+                  "ref": "8437",
+                  "note": "Page after 500 response shows no error message or visual feedback"
+                },
+                {
+                  "type": "event",
+                  "ref": "12507",
+                  "note": "User clicked 'Save brand profile' a second time"
+                },
+                {
+                  "type": "event",
+                  "ref": "12510",
+                  "note": "Second POST /api/brand request also failed with HTTP 500"
+                },
+                {
+                  "type": "frame",
+                  "ref": "12810",
+                  "note": "Page remains unchanged with no error banner or notification"
+                }
+              ],
+              "repro_steps": [
+                "Navigate to /app/brands/new",
+                "Fill in the Brand name, Website, Tone of voice, and 'What do you sell?' fields",
+                "Click the 'Save brand profile' button",
+                "Observe network failure (500) and lack of error message or feedback in the UI"
+              ],
+              "suggested_issue": {
+                "title": "POST /api/brand fails with 500 and silently fails in UI without showing error",
+                "body": "When saving a new brand profile at /app/brands/new, the POST request to /api/brand returns a 500 Internal Server Error. Additionally, the application does not catch or display any error state or message to the user, leaving the form in an unresponsive state."
+              }
+            }
+          ],
+          "duration_ms": 36729,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.032542,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 36.729088,
+        "task_name": "task",
+        "test.case.name": "save_500_silent"
+      }
+    },
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "4e8653a983ed4d0b",
+      "end_timestamp": "2026-12-06T00:53:30.980446Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "detected": {
+            "name": "detected",
+            "value": true,
+            "reason": "Expected ['endless_spinner', 'slow_response'] overlapping 5827..21564 ms (1500 ms slack).",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "endless_spinner [1/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "endless_spinner.json",
+          "sha256": "3d67dc1871ec988a687dc883cad4acbe447dfcd3d709461b8ec5ba13de1d1426"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "endless_spinner",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 102275
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 4663
+              }
+            ],
+            "total": 106938
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.048989099999999994
+              }
+            ],
+            "total": 0.048989099999999994
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "confidence_reason"
+            ],
+            "matched_substring": "session"
+          },
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": "endless_spinner",
+          "kinds": [
+            "endless_spinner",
+            "slow_response"
+          ],
+          "window_start_ms": 5827,
+          "window_end_ms": 21564,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 6,
+          "input_tokens": 102275,
+          "output_tokens": 4663,
+          "thoughts_tokens": 3763,
+          "text_prompt_tokens": 18143,
+          "image_prompt_tokens": 84132,
+          "text_candidates_tokens": 900,
+          "cost": 0.048989099999999994,
+          "cache_read.input_tokens": 66968,
+          "cached_content_tokens": 66968,
+          "text_cache_tokens": 11867,
+          "image_cache_tokens": 55101,
+          "cache_read_tokens": 66968
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "The user navigated to the campaign workspace to generate ad concepts. After typing in a brief and clicking 'Generate concepts', the UI showed a 'Generating concepts...' loading spinner that never resolved or timed out. After waiting approximately 15 seconds with no progress, the user navigated back to the Overview page.",
+            "outcome": "blocked",
+            "journey": [
+              {
+                "t_ms": 1965,
+                "route": "/app",
+                "action": "Navigate to /app/campaigns/spring-launch via 'Campaign workspace' navigation link"
+              },
+              {
+                "t_ms": 3260,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Focus and click brief input field 'What should these ads say?'"
+              },
+              {
+                "t_ms": 5826,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Type prompt into brief input field"
+              },
+              {
+                "t_ms": 5827,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Click 'Generate concepts' button"
+              },
+              {
+                "t_ms": 21564,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Navigate back to /app via 'Overview' navigation link after waiting on unresolved spinner"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "[Scrubbed due to 'session']",
+            "coverage": {
+              "frames_shown": 14,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "T7VA@500",
+                    "43AT@24073"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 40
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.048989,
+            "is_demo": false,
+            "duration_ms": 45838
+          },
+          "findings": [
+            {
+              "kind": "endless_spinner",
+              "severity": "blocks_task",
+              "title": "Concept generation hangs indefinitely on loading spinner",
+              "what_happened": "The user entered ad brief text and clicked 'Generate concepts'. A spinner appeared with 'Generating concepts...' and remained pending indefinitely for over 15 seconds without displaying any generated concepts or error messages, prompting the user to navigate away.",
+              "t_start_ms": 5827,
+              "t_end_ms": 21564,
+              "route": "/app/campaigns/spring-launch",
+              "evidence": [
+                {
+                  "type": "event",
+                  "ref": "5827",
+                  "note": "User clicked 'Generate concepts' button"
+                },
+                {
+                  "type": "frame",
+                  "ref": "6427",
+                  "note": "'Generating concepts...' spinner appeared"
+                },
+                {
+                  "type": "frame",
+                  "ref": "21088",
+                  "note": "'Generating concepts...' spinner remained pending after more than 15 seconds of waiting"
+                }
+              ],
+              "repro_steps": [
+                "Navigate from /app to /app/campaigns/spring-launch by clicking 'Campaign workspace'.",
+                "Enter text into the brief field 'What should these ads say?'.",
+                "Click the 'Generate concepts' button.",
+                "Observe that the 'Generating concepts...' spinner runs indefinitely without returning results or an error."
+              ],
+              "suggested_issue": {
+                "title": "Concept generation hangs indefinitely on loading spinner",
+                "body": "Clicking 'Generate concepts' on the campaign workspace page shows a 'Generating concepts...' spinner that never completes or errors out, leaving the user unable to generate ad concepts."
+              }
+            }
+          ],
+          "duration_ms": 45838,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.048989,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 45.838605,
+        "task_name": "task",
+        "test.case.name": "endless_spinner"
+      }
+    },
+    {
+      "span_name": "case: {case_name}",
+      "span_id": "7130e3187cfe4b63",
+      "end_timestamp": "2026-12-06T00:54:04.168467Z",
+      "attributes": {
+        "assertions": {
+          "execution_completed": {
+            "name": "execution_completed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "sight_passed": {
+            "name": "sight_passed",
+            "value": true,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          },
+          "detected": {
+            "name": "detected",
+            "value": true,
+            "reason": "Expected ['endless_spinner', 'slow_response'] overlapping 5827..21564 ms (1500 ms slack).",
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "attributes": {},
+        "case_name": "endless_spinner [2/2]",
+        "code.filepath": "evals/evaluate.py",
+        "code.function": "main",
+        "code.lineno": 323,
+        "expected_output": null,
+        "inputs": {
+          "fixture": "endless_spinner.json",
+          "sha256": "3d67dc1871ec988a687dc883cad4acbe447dfcd3d709461b8ec5ba13de1d1426"
+        },
+        "labels": {},
+        "logfire.experiment.source_case_name": "endless_spinner",
+        "logfire.metrics": {
+          "gen_ai.client.token.usage": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "input"
+                },
+                "total": 38772
+              },
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud",
+                  "gen_ai.token.type": "output"
+                },
+                "total": 3452
+              }
+            ],
+            "total": 42224
+          },
+          "operation.cost": {
+            "details": [
+              {
+                "attributes": {
+                  "gen_ai.operation.name": "chat",
+                  "gen_ai.provider.name": "google-cloud",
+                  "gen_ai.request.model": "gemini-3.8-flash",
+                  "gen_ai.response.model": "gemini-3.8-flash",
+                  "gen_ai.system": "google-cloud"
+                },
+                "total": 0.028832475
+              }
+            ],
+            "total": 0.028832475
+          }
+        },
+        "logfire.msg_template": "case: {case_name}",
+        "logfire.scrubbed": [
+          {
+            "path": [
+              "attributes",
+              "output",
+              "report",
+              "coverage",
+              "limits",
+              2
+            ],
+            "matched_substring": "session"
+          }
+        ],
+        "metadata": {
+          "synthetic": true,
+          "defect": "endless_spinner",
+          "kinds": [
+            "endless_spinner",
+            "slow_response"
+          ],
+          "window_start_ms": 5827,
+          "window_end_ms": 21564,
+          "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+        },
+        "metrics": {
+          "requests": 3,
+          "input_tokens": 38772,
+          "output_tokens": 3452,
+          "thoughts_tokens": 2545,
+          "image_prompt_tokens": 29889,
+          "text_prompt_tokens": 8883,
+          "text_candidates_tokens": 907,
+          "cost": 0.028832475,
+          "cache_read.input_tokens": 19543,
+          "cached_content_tokens": 19543,
+          "image_cache_tokens": 14836,
+          "text_cache_tokens": 4707,
+          "cache_read_tokens": 19543
+        },
+        "output": {
+          "status": "completed",
+          "report": {
+            "summary": "The user navigated to the Campaign workspace to create ad concepts for the Spring launch campaign. After typing a brief and clicking 'Generate concepts', the application displayed a 'Generating concepts...' loading spinner that remained stuck indefinitely for over 15 seconds without resolving or displaying an error message. The user subsequently abandoned the task by navigating back to the Overview page.",
+            "outcome": "abandoned",
+            "journey": [
+              {
+                "t_ms": 5,
+                "route": "/app",
+                "action": "Loaded dashboard overview"
+              },
+              {
+                "t_ms": 1965,
+                "route": "/app",
+                "action": "Clicked 'Campaign workspace' navigation link"
+              },
+              {
+                "t_ms": 3260,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Focused and clicked ad brief textarea"
+              },
+              {
+                "t_ms": 5826,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Entered ad brief text"
+              },
+              {
+                "t_ms": 5827,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Clicked 'Generate concepts' button"
+              },
+              {
+                "t_ms": 13354,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Waited for concept generation while spinner remained pending"
+              },
+              {
+                "t_ms": 21564,
+                "route": "/app/campaigns/spring-launch",
+                "action": "Clicked 'Overview' navigation link to exit workspace"
+              }
+            ],
+            "confidence": "high",
+            "confidence_reason": "The timeline and captured frames clearly demonstrate the user triggering 'Generate concepts', followed by an indefinite loading spinner ('Generating concepts...') persisting for over 15 seconds until the user gives up and navigates back to Overview.",
+            "coverage": {
+              "frames_shown": 11,
+              "limits": [
+                "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+                "Images and fonts may be unavailable; page appearance is reconstructed.",
+                "[Scrubbed due to 'session']"
+              ],
+              "sight": {
+                "ok": true,
+                "frame_codes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": [],
+                  "reported": [
+                    "TUWM@500",
+                    "WE7A@24073"
+                  ]
+                },
+                "clip_codes": {
+                  "expected": 0,
+                  "matched": 0,
+                  "missed": [],
+                  "reported": []
+                },
+                "dom_probes": {
+                  "expected": 2,
+                  "matched": 2,
+                  "missed": []
+                },
+                "unanchored_findings": 0
+              },
+              "event_count": 40
+            },
+            "model": "gateway/google:gemini-3.8-flash",
+            "cost_usd": 0.028832,
+            "is_demo": false,
+            "duration_ms": 33181
+          },
+          "findings": [
+            {
+              "kind": "endless_spinner",
+              "severity": "blocks_task",
+              "title": "Concept generation hangs indefinitely without resolving or timing out",
+              "what_happened": "After the user entered brief details and clicked 'Generate concepts', the Concepts section displayed a loading spinner with 'Generating concepts...'. The spinner continued indefinitely for over 15 seconds without displaying generated concepts or an error state, prompting the user to navigate back to the Overview page.",
+              "t_start_ms": 5827,
+              "t_end_ms": 21564,
+              "route": "/app/campaigns/spring-launch",
+              "evidence": [
+                {
+                  "type": "event",
+                  "ref": "5827",
+                  "note": "User clicks 'Generate concepts' button"
+                },
+                {
+                  "type": "frame",
+                  "ref": "6427",
+                  "note": "UI enters loading state showing 'Generating concepts...' with spinner"
+                },
+                {
+                  "type": "frame",
+                  "ref": "21484",
+                  "note": "UI still shows 'Generating concepts...' after 15 seconds without completing or erroring"
+                },
+                {
+                  "type": "event",
+                  "ref": "21564",
+                  "note": "User gives up and clicks 'Overview' navigation link"
+                }
+              ],
+              "repro_steps": [
+                "Navigate to the 'Campaign workspace' (/app/campaigns/spring-launch).",
+                "Enter text into the 'What should these ads say?' textarea.",
+                "Click the 'Generate concepts' button.",
+                "Observe that 'Generating concepts...' spinner runs indefinitely and never produces concepts or an error message."
+              ],
+              "suggested_issue": {
+                "title": "Ad concept generation hangs indefinitely on loading spinner",
+                "body": "Clicking 'Generate concepts' triggers the loading state ('Generating concepts...'), but the operation never completes, times out, or presents an error, blocking ad concept generation."
+              }
+            }
+          ],
+          "duration_ms": 33182,
+          "error_type": null
+        },
+        "scores": {
+          "cost_usd": {
+            "name": "cost_usd",
+            "value": 0.028832,
+            "reason": null,
+            "source": {
+              "name": "PlantedBehavior",
+              "arguments": null
+            },
+            "evaluator_version": null
+          }
+        },
+        "task_duration": 33.182368,
+        "task_name": "task",
+        "test.case.name": "endless_spinner"
+      }
+    }
+  ]
+}

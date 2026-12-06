@@ -1,0 +1,218 @@
+{
+  "name": "replay-jam-synthetic-smoke-2026-12-06",
+  "cases": [
+    {
+      "name": "save_500_silent",
+      "inputs": {
+        "fixture": "save_500_silent.json",
+        "sha256": "58c0e3da818af183033b5f49c8c74b4036c82f64ab89f57717f6ef94eb762a4c"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": "save_500_silent",
+        "kinds": [
+          "silent_failure",
+          "failed_request"
+        ],
+        "window_start_ms": 8133,
+        "window_end_ms": 16389,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "output": {
+        "status": "execution_failed",
+        "report": {},
+        "findings": [],
+        "duration_ms": 7272,
+        "error_type": "ModelNotFoundError"
+      },
+      "metrics": {
+        "requests": 1
+      },
+      "attributes": {},
+      "scores": {},
+      "labels": {},
+      "assertions": {
+        "execution_completed": {
+          "name": "execution_completed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        },
+        "sight_passed": {
+          "name": "sight_passed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        }
+      },
+      "task_duration": 7.272964,
+      "total_duration": 7.274481,
+      "source_case_name": null,
+      "trace_id": "01a248ccdcfe32da1b95a9f384c086fb",
+      "span_id": "7e2ba9b7e0f549b2",
+      "evaluator_failures": []
+    },
+    {
+      "name": "endless_spinner",
+      "inputs": {
+        "fixture": "endless_spinner.json",
+        "sha256": "3d67dc1871ec988a687dc883cad4acbe447dfcd3d709461b8ec5ba13de1d1426"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": "endless_spinner",
+        "kinds": [
+          "endless_spinner",
+          "slow_response"
+        ],
+        "window_start_ms": 5827,
+        "window_end_ms": 21564,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "output": {
+        "status": "execution_failed",
+        "report": {},
+        "findings": [],
+        "duration_ms": 5065,
+        "error_type": "ModelNotFoundError"
+      },
+      "metrics": {
+        "requests": 1
+      },
+      "attributes": {},
+      "scores": {},
+      "labels": {},
+      "assertions": {
+        "execution_completed": {
+          "name": "execution_completed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        },
+        "sight_passed": {
+          "name": "sight_passed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        }
+      },
+      "task_duration": 5.06524,
+      "total_duration": 5.066369,
+      "source_case_name": null,
+      "trace_id": "01a248ccdcfe32da1b95a9f384c086fb",
+      "span_id": "85d301c2481c4291",
+      "evaluator_failures": []
+    },
+    {
+      "name": "clean_brand_and_concepts",
+      "inputs": {
+        "fixture": "clean_brand_and_concepts.json",
+        "sha256": "cfcc87b9f0ca4a7a09a4e30388fe429b0045ef6b52f22d1e2ab372007c37c771"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": null,
+        "kinds": [],
+        "window_start_ms": 0,
+        "window_end_ms": 0,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "output": {
+        "status": "execution_failed",
+        "report": {},
+        "findings": [],
+        "duration_ms": 5928,
+        "error_type": "ModelNotFoundError"
+      },
+      "metrics": {
+        "requests": 1
+      },
+      "attributes": {},
+      "scores": {},
+      "labels": {},
+      "assertions": {
+        "execution_completed": {
+          "name": "execution_completed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        },
+        "sight_passed": {
+          "name": "sight_passed",
+          "value": false,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        }
+      },
+      "task_duration": 5.928744,
+      "total_duration": 5.929929,
+      "source_case_name": null,
+      "trace_id": "01a248ccdcfe32da1b95a9f384c086fb",
+      "span_id": "7cfbca871861576b",
+      "evaluator_failures": []
+    }
+  ],
+  "failures": [],
+  "analyses": [],
+  "report_evaluator_failures": [],
+  "experiment_metadata": {
+    "source_sha256": {
+      "src/replay_jam/review/__init__.py": "0ca7b233cc89f6d360dbd463a09ab16a07be4c011b3da7c52e31261c559eabc6",
+      "src/replay_jam/review/dom.py": "382473932827f4a77d329aca16648c2986ba74aecc54e3af7044bc39c7a6a697",
+      "src/replay_jam/review/engine.py": "ca70168c20237ee93dccf1fc70c666af164bf903971e3d602c2e5e53948d67df",
+      "src/replay_jam/review/events.py": "7a46e2f4e6104da585e057f3e87196db9b1aa9a08d335d43756d7ab0a079d1d8",
+      "src/replay_jam/review/keyframes.py": "538ac40aa9cac214b210daa61ecc4d3c870316dd10c1090e1554aee0a0a00936",
+      "src/replay_jam/review/models.py": "b5c9d618a190c230f3bb5b13580d0606d79f813f947317ff47a54417aec0b46c",
+      "src/replay_jam/review/sight.py": "d5cbec7faf8e9b63400b37bad56eb08b5d56fe47783e13cc6ea78820b58a1b9a",
+      "src/replay_jam/review/signals.py": "6c6a7975c49b3b29be89737b7fff53ea29af661b7bca19923f457af372f37814",
+      "src/replay_jam/review/timeline.py": "0829f0769f7a53e71150f3a534b3a206059a4b3a13cc89d4fe32c34242d2069b",
+      "renderer/assets.mjs": "1d08e37e5c99f73b9916cf9846b809877280196da5f11347127160cf272c836d",
+      "renderer/render.mjs": "3c8b4ee14ed751362315bb326f862c051a37fbf90804f925cd8e56b850b2bd13",
+      "renderer/package-lock.json": "3bc2a469b536901a3b7788dbb645e58f13f2d3b7e426c74dce145f43850d96d1",
+      "evals/evaluate.py": "b36718b57ee935c2eeb09e421b66204a70e054c071d91a64fccf157bb4dba100"
+    },
+    "prompt_sha256": "7680555819c70752cda8749885e625a09fc147b8e4519848fcc82ea15f353a99",
+    "pydantic_ai": "2.79.0",
+    "pydantic_evals": "2.79.0",
+    "logfire": "6.2.0",
+    "model": "gateway/google:gemini-2.5-flash",
+    "repeat": 1,
+    "scope": "synthetic regression only",
+    "max_frames": 16,
+    "max_requests": 8,
+    "timeout_seconds": 180,
+    "asset_origins": [],
+    "started_at": "2026-12-06T00:41:54.208952+00:00"
+  },
+  "trace_id": "01a248ccdcfe32da1b95a9f384c086fb",
+  "span_id": "4776bf3d36802cb6",
+  "dataset_name": "replay_jam_synthetic_v1",
+  "experiment_url": "https://logfire-eu.pydantic.dev/popjam/popjam/evals/replay_jam_synthetic_v1/compare?experiment=01a248ccdcfe32da1b95a9f384c086fb-4776bf3d36802cb6"
+}

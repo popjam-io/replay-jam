@@ -1,0 +1,99 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docker:
+    name: Clean Docker build and restart persistence
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Build the standalone image
+        run: docker build -t replay-jam:local .
+      - name: Verify the private API, sandboxed renderer and restart persistence
+        run: python3 scripts/docker-smoke.py
+
+  verify:
+    name: Python ${{ matrix.python }} and browser checks
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12', '3.14']
+    env:
+      GOOGLE_API_KEY: ''
+      GEMINI_API_KEY: ''
+      PYDANTIC_AI_GATEWAY_API_KEY: ''
+      REPLAY_JAM_WORKER_ENABLED: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            web/package-lock.json
+            renderer/package-lock.json
+            packages/recorder/package-lock.json
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.13.13'
+          python-version: ${{ matrix.python }}
+          enable-cache: true
+      - name: Install locked Python dependencies
+        run: uv sync --frozen --extra postgres
+      - name: Install locked JavaScript dependencies
+        run: |
+          npm ci --prefix web
+          npm ci --prefix packages/recorder
+          npm ci --prefix renderer
+      - name: Install Chromium and its system libraries
+        run: node renderer/node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+      - name: Python lint and tests, including the real renderer
+        run: |
+          uv run --frozen --extra postgres ruff check src tests scripts/audit-licenses.py
+          uv run --frozen --extra postgres pytest -q --junitxml=artifacts/pytest.xml
+      - name: Recorder unit tests and build
+        run: |
+          npm --prefix packages/recorder test
+          npm --prefix packages/recorder run typecheck
+          npm --prefix packages/recorder run build
+      - name: Renderer request isolation tests
+        run: npm --prefix renderer test
+      - name: Dashboard tests and production build
+        run: |
+          npm --prefix web test
+          npm --prefix web run build
+      - name: Real browser capture and masking
+        run: node scripts/capture-smoke.mjs
+      - name: Inventory dependency licenses and verify notice files
+        run: >-
+          uv run --frozen --extra postgres python scripts/audit-licenses.py
+          --output artifacts/dependency-licenses.json
+          --notices-dir artifacts/licenses
+          --public-notices artifacts/browser-notices.txt
+          --recorder-notices artifacts/recorder-notices.txt
+      - name: Save verification artifacts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: verification-python-${{ matrix.python }}
+          path: artifacts/
+          retention-days: 7

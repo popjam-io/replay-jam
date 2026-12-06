@@ -1,0 +1,74 @@
+[
+  {
+    "case": "save_500_silent",
+    "id": "d80a7590-308b-4814-9301-88756f5a6401",
+    "source": "POPJAM replay_planted_v1 synthetic fixture",
+    "source_chunks": [
+      {
+        "file": "000000.json.gz",
+        "sha256": "3c6409819dec61f84fa04645cb0249df12111d0973ea68a5b7547a1568ea2265"
+      },
+      {
+        "file": "000001.json.gz",
+        "sha256": "0a26ba8d35af125ae58d98dcd4e6ea060865f1924ccba9404f4997735fac56fe"
+      },
+      {
+        "file": "000002.json.gz",
+        "sha256": "a662ef118717b2a9879d845a7710acb4361528addbcaa794d38e5c72bedd2fa8"
+      }
+    ],
+    "changes": [
+      "Replaced fixture localhost URLs with sample.replay.invalid.",
+      "Removed synthetic user and session attributes from chunk metadata.",
+      "Added clearly labeled hand-authored illustrative reports."
+    ]
+  },
+  {
+    "case": "endless_spinner",
+    "id": "d80a7590-308b-4814-9301-88756f5a6402",
+    "source": "POPJAM replay_planted_v1 synthetic fixture",
+    "source_chunks": [
+      {
+        "file": "000000.json.gz",
+        "sha256": "036421a9a567deeed737f5b6700322e2e67153d87a317e380fe486f4d0288693"
+      },
+      {
+        "file": "000001.json.gz",
+        "sha256": "dcb8db3fb5be23ae391f604924e2e5320e42a64df08e2d689ce208f1949ba9ed"
+      },
+      {
+        "file": "000002.json.gz",
+        "sha256": "4fd456386b0507a5eaca5f3324fc5f4633dae1641635ba92e889e5b785242e8e"
+      }
+    ],
+    "changes": [
+      "Replaced fixture localhost URLs with sample.replay.invalid.",
+      "Removed synthetic user and session attributes from chunk metadata.",
+      "Added clearly labeled hand-authored illustrative reports."
+    ]
+  },
+  {
+    "case": "clean_brand_and_concepts",
+    "id": "d80a7590-308b-4814-9301-88756f5a6403",
+    "source": "POPJAM replay_planted_v1 synthetic fixture",
+    "source_chunks": [
+      {
+        "file": "000000.json.gz",
+        "sha256": "76a6342354f81d65ffb919ce0b7dfa49d675364e87e9e0241f99742311cc0087"
+      },
+      {
+        "file": "000001.json.gz",
+        "sha256": "e80f02d0edbbf5e1a34a173d6ed113edfb63861382a9fd38be56d89c72a423c9"
+      },
+      {
+        "file": "000002.json.gz",
+        "sha256": "a28ee580d149a1ba7002226c5d38a646782c31a5a3f97562c702e88a6426fdb5"
+      }
+    ],
+    "changes": [
+      "Replaced fixture localhost URLs with sample.replay.invalid.",
+      "Removed synthetic user and session attributes from chunk metadata.",
+      "Added clearly labeled hand-authored illustrative reports."
+    ]
+  }
+]

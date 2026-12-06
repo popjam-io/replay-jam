@@ -1,0 +1,212 @@
+{
+  "name": "replay-jam-clean-smoke-2026-12-06",
+  "cases": [
+    {
+      "name": "clean_brand_and_concepts",
+      "inputs": {
+        "fixture": "clean_brand_and_concepts.json",
+        "sha256": "cfcc87b9f0ca4a7a09a4e30388fe429b0045ef6b52f22d1e2ab372007c37c771"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": null,
+        "kinds": [],
+        "window_start_ms": 0,
+        "window_end_ms": 0,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "output": {
+        "status": "completed",
+        "report": {
+          "summary": "The user navigated from the Overview dashboard to complete their brand profile, entered profile details, and successfully saved the form. Next, they navigated to the Campaign workspace, entered brief text to generate concepts, and then navigated to the Reports view to review campaign metrics. All actions and transitions executed cleanly without errors or blockers.",
+          "outcome": "browsing",
+          "journey": [
+            {
+              "t_ms": 2033,
+              "route": "/app",
+              "action": "Viewed the Overview dashboard and clicked 'Complete brand profile'"
+            },
+            {
+              "t_ms": 3312,
+              "route": "/app/brands/new",
+              "action": "Navigated to brand profile form and filled out brand name, website, tone of voice, and product description"
+            },
+            {
+              "t_ms": 8511,
+              "route": "/app/brands/new",
+              "action": "Clicked 'Save brand profile' and received confirmation of successful save"
+            },
+            {
+              "t_ms": 11093,
+              "route": "/app/brands/new",
+              "action": "Clicked 'Campaign workspace' link in the sidebar navigation"
+            },
+            {
+              "t_ms": 12379,
+              "route": "/app/campaigns/spring-launch",
+              "action": "Entered ad brief details into the brief input field"
+            },
+            {
+              "t_ms": 14961,
+              "route": "/app/campaigns/spring-launch",
+              "action": "Clicked 'Generate concepts' button, triggering concept generation"
+            },
+            {
+              "t_ms": 18847,
+              "route": "/app/campaigns/spring-launch",
+              "action": "Clicked 'Reports' link in the sidebar navigation to view performance reports"
+            }
+          ],
+          "confidence": "high",
+          "confidence_reason": "The entire session proceeded smoothly without any UI failures, dead clicks, or console/network errors. The user successfully filled and saved the brand profile form, initiated concept generation in the campaign workspace, and navigated to view reports.",
+          "coverage": {
+            "frames_shown": 13,
+            "limits": [
+              "DOM replay cannot reproduce canvas or cross-origin embedded frames.",
+              "Images and fonts may be unavailable; page appearance is reconstructed.",
+              "Keyframes do not prove continuous motion or every moment of a session."
+            ],
+            "sight": {
+              "ok": true,
+              "frame_codes": {
+                "expected": 2,
+                "matched": 2,
+                "missed": [],
+                "reported": [
+                  "W9MU@500",
+                  "TAVH@21855"
+                ]
+              },
+              "clip_codes": {
+                "expected": 0,
+                "matched": 0,
+                "missed": [],
+                "reported": []
+              },
+              "dom_probes": {
+                "expected": 2,
+                "matched": 2,
+                "missed": []
+              },
+              "unanchored_findings": 0
+            },
+            "event_count": 84
+          },
+          "model": "gateway/google:gemini-3.8-flash",
+          "cost_usd": 0.053626,
+          "is_demo": false,
+          "duration_ms": 58222
+        },
+        "findings": [],
+        "duration_ms": 58222,
+        "error_type": null
+      },
+      "metrics": {
+        "requests": 6,
+        "input_tokens": 104590,
+        "output_tokens": 5451,
+        "thoughts_tokens": 4802,
+        "image_prompt_tokens": 80811,
+        "text_prompt_tokens": 23779,
+        "text_candidates_tokens": 649,
+        "cost": 0.05362635,
+        "cache_read.input_tokens": 67048,
+        "cached_content_tokens": 67048,
+        "text_cache_tokens": 15654,
+        "image_cache_tokens": 51394,
+        "cache_read_tokens": 67048
+      },
+      "attributes": {},
+      "scores": {
+        "cost_usd": {
+          "name": "cost_usd",
+          "value": 0.053626,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        }
+      },
+      "labels": {},
+      "assertions": {
+        "execution_completed": {
+          "name": "execution_completed",
+          "value": true,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        },
+        "sight_passed": {
+          "name": "sight_passed",
+          "value": true,
+          "reason": null,
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        },
+        "no_false_alarm": {
+          "name": "no_false_alarm",
+          "value": true,
+          "reason": "Clean control produced 0 findings.",
+          "source": {
+            "name": "PlantedBehavior",
+            "arguments": null
+          },
+          "evaluator_version": null
+        }
+      },
+      "task_duration": 58.223048,
+      "total_duration": 58.22832,
+      "source_case_name": null,
+      "trace_id": "01a248d461a2f80516050020ebaa0623",
+      "span_id": "b4c1c844a7dd32a5",
+      "evaluator_failures": []
+    }
+  ],
+  "failures": [],
+  "analyses": [],
+  "report_evaluator_failures": [],
+  "experiment_metadata": {
+    "source_sha256": {
+      "src/replay_jam/review/__init__.py": "83045d7cef72744dab033a1bf41fd1af33cfbf6cdd75eb95e982d21ac13fa1af",
+      "src/replay_jam/review/dom.py": "7750ba50dd3a83c31d64a239886929572e3ed9062dc5652c6fc1460fbea35cee",
+      "src/replay_jam/review/engine.py": "5df3d59ff62d07c1a4b61c597ed3f62d76671509baee9775bddf64f9e03d17ee",
+      "src/replay_jam/review/events.py": "fed405c1e1ae5c056ea20793f58d6d2bae354ff740a1354457d1277fa710eda9",
+      "src/replay_jam/review/keyframes.py": "f7f7c5dfb25c7841f95096578b79531f81d7bab608b76ed6696a14a6bf2084df",
+      "src/replay_jam/review/models.py": "4c10c98d3b4a8284329812ae31ba64dc41a4788febb515b70cf79162fde5431e",
+      "src/replay_jam/review/sight.py": "9b55035e81b0cf5f0649f8a3243f98480e2bb1adcda52d58c64958635805ee38",
+      "src/replay_jam/review/signals.py": "f3f2cf0d412ebd5177c2cce29b1aa62f1334dc7f0d69ebbb8ead9fd77ea0bb14",
+      "src/replay_jam/review/timeline.py": "b186c23518f800d493738c0cf6ed539c5aa70c9a9eefbd382489c52cda724c98",
+      "renderer/assets.mjs": "1d08e37e5c99f73b9916cf9846b809877280196da5f11347127160cf272c836d",
+      "renderer/render.mjs": "a12d628e87d8c78a63792fa0e07c17c3b600efed8e7191f54eb2933128d73251",
+      "renderer/package-lock.json": "3bc2a469b536901a3b7788dbb645e58f13f2d3b7e426c74dce145f43850d96d1",
+      "evals/evaluate.py": "b5f3384a35f08ec6a03cf2e8fb6afc0644944c3f141fd11bb7f2b80cc4f5e266"
+    },
+    "prompt_sha256": "7680555819c70752cda8749885e625a09fc147b8e4519848fcc82ea15f353a99",
+    "pydantic_ai": "2.79.0",
+    "pydantic_evals": "2.79.0",
+    "logfire": "6.2.0",
+    "model": "gateway/google:gemini-3.8-flash",
+    "repeat": 1,
+    "scope": "synthetic regression only",
+    "case_filter": "clean_brand_and_concepts",
+    "max_frames": 16,
+    "max_requests": 8,
+    "max_total_tokens": 200000,
+    "timeout_seconds": 180,
+    "asset_origins": [],
+    "started_at": "2026-12-06T00:50:07.522133+00:00"
+  },
+  "trace_id": "01a248d461a2f80516050020ebaa0623",
+  "span_id": "f409e67885ccf1a9",
+  "dataset_name": "replay_jam_synthetic_v1",
+  "experiment_url": "https://logfire-eu.pydantic.dev/popjam/popjam/evals/replay_jam_synthetic_v1/compare?experiment=01a248d461a2f80516050020ebaa0623-f409e67885ccf1a9"
+}

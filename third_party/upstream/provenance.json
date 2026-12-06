@@ -1,0 +1,14 @@
+{
+  "rrweb-2.3.1": {
+    "source": "https://raw.githubusercontent.com/rrweb-io/rrweb/33ad9604e14a62426e04ac597e749fc7d7039935/LICENSE",
+    "commit": "33ad9604e14a62426e04ac597e749fc7d7039935",
+    "sha256": "e49e62397b603438476e0d6b5ca3b6e6d4f23a80594e596aff29ac04fa3e1b1c",
+    "reason": "NPM runtime packages declare MIT but omit a standalone license file; copied unchanged from their release commit."
+  },
+  "feather-4.29.2": {
+    "source": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/LICENSE",
+    "commit": "1b002399e8758fb2bccea4d07312dc9e0f43dcb8",
+    "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee",
+    "reason": "Lucide retains Feather MIT portions; include the original copyright and MIT license alongside Lucide ISC."
+  }
+}

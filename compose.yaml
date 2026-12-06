@@ -1,0 +1,23 @@
+services:
+  replay-jam:
+    build: .
+    ports:
+      - "127.0.0.1:${REPLAY_JAM_PORT:-8000}:8000"
+    environment:
+      REPLAY_JAM_ADMIN_TOKEN: ${REPLAY_JAM_ADMIN_TOKEN:?Run ./start.sh or set a long dashboard token}
+      REPLAY_JAM_PUBLIC_URL: ${REPLAY_JAM_PUBLIC_URL:-http://localhost:8000}
+      REPLAY_JAM_MODEL: ${REPLAY_JAM_MODEL:-google-gla:gemini-3.8-flash}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      REPLAY_JAM_RETENTION_DAYS: ${REPLAY_JAM_RETENTION_DAYS:-14}
+      REPLAY_JAM_DAILY_REVIEW_LIMIT: ${REPLAY_JAM_DAILY_REVIEW_LIMIT:-20}
+    volumes:
+      - replay-data:/data
+    shm_size: "256mb"
+    init: true
+    security_opt:
+      - seccomp=./docker/seccomp.json
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+volumes:
+  replay-data:

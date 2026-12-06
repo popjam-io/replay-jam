@@ -1,0 +1,15 @@
+.git
+.logfire
+.vercel
+.env
+.env.*
+.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+data
+test-results
+playwright-report
+artifacts/private

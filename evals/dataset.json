@@ -1,0 +1,65 @@
+{
+  "$schema": "dataset.schema.json",
+  "name": "replay_jam_synthetic_v1",
+  "cases": [
+    {
+      "name": "save_500_silent",
+      "inputs": {
+        "fixture": "save_500_silent.json",
+        "sha256": "58c0e3da818af183033b5f49c8c74b4036c82f64ab89f57717f6ef94eb762a4c"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": "save_500_silent",
+        "kinds": [
+          "silent_failure",
+          "failed_request"
+        ],
+        "window_start_ms": 8133,
+        "window_end_ms": 16389,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "evaluators": []
+    },
+    {
+      "name": "endless_spinner",
+      "inputs": {
+        "fixture": "endless_spinner.json",
+        "sha256": "3d67dc1871ec988a687dc883cad4acbe447dfcd3d709461b8ec5ba13de1d1426"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": "endless_spinner",
+        "kinds": [
+          "endless_spinner",
+          "slow_response"
+        ],
+        "window_start_ms": 5827,
+        "window_end_ms": 21564,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "evaluators": []
+    },
+    {
+      "name": "clean_brand_and_concepts",
+      "inputs": {
+        "fixture": "clean_brand_and_concepts.json",
+        "sha256": "cfcc87b9f0ca4a7a09a4e30388fe429b0045ef6b52f22d1e2ab372007c37c771"
+      },
+      "metadata": {
+        "synthetic": true,
+        "defect": null,
+        "kinds": [],
+        "window_start_ms": 0,
+        "window_end_ms": 0,
+        "source": "POPJAM replay_planted_v1; transformed public Replay Jam fixture"
+      },
+      "expected_output": null,
+      "evaluators": []
+    }
+  ],
+  "evaluators": [],
+  "report_evaluators": []
+}
